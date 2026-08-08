@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Persistence</title>
+    <link rel="stylesheet" href="save.css">
+</head>
+
+
+<body>
+
+
+    <div class="container">
+
+        <h2>Trip Registration</h2>
+
+
+        <label>Name</label>
+        <input type="text" id="name" required>
+
+
+        <label>Destination</label>
+        <select id="destination">
+
+            <option value="">Choose Destination</option>
+            <option value="Paris">Paris</option>
+            <option value="Dubai">Dubai</option>
+            <option value="Tokyo">Tokyo</option>
+            <option value="London">London</option>
+            <option value="New York">New York</option>
+
+        </select>
+
+
+        <label>Trip Date</label>
+        <input type="date" id="date">
+
+
+        <button id="saveBtn">
+            Save Trip
+        </button>
+
+
+
+        <div id="savedTrip">
+
+            <h3>Last Saved Trip:</h3>
+
+            <p id="display">
+                No trip saved yet
+            </p>
+
+        </div>
+
+    </div>
+
+</body>
+    <script src="save.js"></script>
+</html>

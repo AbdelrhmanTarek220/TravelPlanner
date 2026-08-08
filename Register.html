@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Register.css">
+</head>
+
+<body>
+    
+<div class="container">
+
+    <h2>Travel Registration Form</h2>
+
+    <form action="index.html">
+
+        <!-- Full Name -->
+        <label>Full Name</label>
+        <input
+            type="text"
+            required
+            pattern="[A-Za-z ]{3,30}"
+            placeholder="Enter your full name">
+            <br>
+
+        <!-- Email -->
+        <label>Email</label>
+        <input
+            type="email"
+            required
+            placeholder="example@email.com">
+            <br>
+
+        <!-- Trip Date (Date Picker) -->
+        <label>Trip Date</label>
+        <input
+            type="date"
+            required>
+            <br>
+
+        <!-- Destination with Datalist -->
+        <label>Destination</label>
+
+        <input
+            list="places"
+            required
+            placeholder="Choose a destination">
+            <br>
+
+        <datalist id="places">
+            <option value="Paris">
+            <option value="London">
+            <option value="Dubai">
+            <option value="Tokyo">
+            <option value="New York">
+        </datalist>
+
+        <!-- Budget -->
+        <label>
+            Budget:
+            <span id="budgetValue">500</span> $
+        </label>
+        
+
+        <input
+            type="range"
+            id="budget"
+            min="100"
+            max="5000"
+            value="500">
+            <br>
+
+        <!-- Phone -->
+        <label>Phone Number</label>
+
+        <input
+            type="tel"
+            required
+            pattern="[0-9]{11}"
+            placeholder="11 digits">
+            
+
+        <button type="submit">
+            Register
+        </button>
+
+    </form>
+
+</div>
+
+
+</body>
+<script src="script.js"></script>
+</html>
